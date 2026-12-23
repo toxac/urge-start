@@ -11,9 +11,9 @@ export default async function OnboardingPage({
 
   return (
     <AuthShell
-      eyebrow="Welcome to Urge"
-      title="Set up your profile."
-      description="Let's get the basics out of the way before we start the program."
+      eyebrow="Welcome to the sandbox"
+      title="Start from where you actually are."
+      description="Set up your profile—and if you feel like it, share a quick note on what life looks like right now. Nothing here is graded."
     >
       <OnboardingForm intent={intent} />
     </AuthShell>
