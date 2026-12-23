@@ -5,11 +5,11 @@ import Link from "next/link";
 import { ArrowDown, ArrowRight } from "lucide-react";
 
 const assumptions = [
-  "You need money.",
-  "You need connections.",
-  "You need a great idea.",
-  "You need experience.",
-  "You need to know what you're doing.",
+  "You need investor money.",
+  "You need a pitch deck.",
+  "You need a massive idea.",
+  "You need permission.",
+  "You need to have it all figured out.",
 ];
 
 const waysToBuild = [
@@ -35,8 +35,8 @@ const waysToBuild = [
   },
   {
     number: "05",
-    title: "An idea.",
-    description: "Something that should exist.",
+    title: "An experiment.",
+    description: "Something small that deserves to exist.",
   },
 ];
 
@@ -52,27 +52,27 @@ const startingAssets = [
 const support = [
   {
     number: "01",
-    title: "A path",
+    title: "A sandbox",
     description:
-      "A structured program that turns uncertainty into the next useful action.",
+      "Six guided missions to observe real people, shape an honest offer, build v1, and learn from real numbers — without waiting for permission.",
   },
   {
     number: "02",
     title: "People",
     description:
-      "A community of people building alongside you — not watching from the sidelines.",
+      "A community of builders testing imperfect ideas alongside you, sharing what actually worked and what didn't.",
   },
   {
     number: "03",
-    title: "Experts",
+    title: "Real fundamentals",
     description:
-      "Practical help when you reach something you don't know how to solve alone.",
+      "No business-school jargon or investor theater. Just clear thinking about the human you're serving, your time, and your money.",
   },
   {
     number: "04",
-    title: "Momentum",
+    title: "Ongoing rhythm",
     description:
-      "Standups, events and accountability that keep an intention from becoming another unfinished idea.",
+      "Bi-monthly standups, forum discussions, and events that keep you connected long after your first launch.",
   },
 ];
 
@@ -140,7 +140,7 @@ export function Home() {
           <div className="flex items-center gap-6">
             <Link
               href="/signup?intent=try"
-              className="text-sm font-medium text-zinc-500 hover:text-zinc-950 transition-colors"
+              className="text-sm font-medium text-zinc-500 transition-colors hover:text-zinc-950"
             >
               Try for free
             </Link>
@@ -163,24 +163,27 @@ export function Home() {
 
         <div className="relative mx-auto w-full max-w-[1320px]">
           <div className="max-w-[1000px]">
-            <p className="urge-eyebrow mb-7">A different way to think about starting</p>
+            <p className="urge-eyebrow mb-7">
+              A human sandbox for building something real
+            </p>
 
             <h1 className="urge-display max-w-[1000px]">
-              You already have
+              Build something
               <br />
-              what it takes
+              useful. Keep it
               <br />
-              to start.
+              human.
             </h1>
 
             <div className="mt-10 flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
               <p className="max-w-[650px] text-lg leading-8 text-zinc-500 md:text-xl">
-                You don't need a perfect idea. You don't need a business
-                degree. And you certainly don't need to look like the kind of
-                founder the internet keeps showing you.
+                Business isn&apos;t just a race to extract value. It&apos;s a
+                way to express what you care about, solve real problems, and
+                connect with people. Urge gives you a safe sandbox to try —
+                without waiting for permission or putting yourself in a box.
               </p>
 
-              <div className="flex items-center gap-4 shrink-0">
+              <div className="flex shrink-0 items-center gap-4">
                 <Link
                   href="/signup?intent=try"
                   className="group inline-flex w-fit items-center gap-3 rounded-full bg-zinc-100 px-6 py-3.5 text-sm font-semibold text-zinc-950 transition-transform duration-300 hover:-translate-y-0.5 hover:bg-zinc-200"
@@ -213,12 +216,12 @@ export function Home() {
       <section id="story" className="bg-white px-6 py-28 md:px-10 md:py-40">
         <div className="mx-auto max-w-[1320px]">
           <div className="grid gap-12 lg:grid-cols-[0.7fr_1.3fr]">
-            <p className="urge-eyebrow">The story we've been told</p>
+            <p className="urge-eyebrow">The story we&apos;ve been told</p>
 
             <div>
               <Reveal>
                 <h2 className="urge-section-title max-w-[760px]">
-                  Starting a business has been made to look harder than it is.
+                  Starting a business has been made to look like a performance.
                 </h2>
               </Reveal>
 
@@ -239,13 +242,15 @@ export function Home() {
 
                 <div className="mt-5 flex min-h-7 items-center gap-3">
                   <span className="h-px w-12 bg-primary" />
-                  <span className="text-sm font-medium text-zinc-500">Maybe.</span>
+                  <span className="text-sm font-medium text-zinc-500">
+                    Not here.
+                  </span>
                 </div>
 
                 <p className="mt-14 max-w-[620px] text-lg leading-8 text-zinc-500">
-                  The truth is less glamorous and much more useful: people have
-                  been building useful businesses with ordinary resources for
-                  a very long time.
+                  The truth is quieter and much more human: people have been
+                  making useful things with ordinary resources — and genuine
+                  curiosity about others — for a very long time.
                 </p>
               </div>
             </div>
@@ -288,24 +293,25 @@ export function Home() {
       {/* SCALE */}
       <section className="bg-white px-6 py-28 md:px-10 md:py-40">
         <div className="mx-auto max-w-[1320px]">
-          <p className="urge-eyebrow">Scale is not the point</p>
+          <p className="urge-eyebrow">Put the customer back at the center</p>
 
           <Reveal className="mt-8">
             <h2 className="urge-section-title max-w-[950px]">
-              A business doesn't have to become enormous to become meaningful.
+              A business doesn&apos;t have to become enormous to become
+              meaningful.
             </h2>
           </Reveal>
 
           <div className="mt-16 grid gap-8 md:grid-cols-2 md:gap-16">
             <p className="max-w-[520px] text-lg leading-8 text-zinc-500">
-              Somewhere along the way, building a business became synonymous
-              with raising money, hiring fast and chasing a very particular
-              definition of success.
+              Somewhere along the way, customers got pushed aside by investor
+              expectations and growth-at-all-costs playbooks. Starting stopped
+              being about helping someone and became about extracting value.
             </p>
             <p className="max-w-[520px] text-lg leading-8 text-zinc-500">
-              Urge starts somewhere simpler: solve something that matters to
-              someone, make it useful, and build it at a scale that makes sense
-              for your life.
+              Urge goes back to basics: notice a real person, solve something
+              that genuinely matters to them, and build at a scale that fits
+              your life and values.
             </p>
           </div>
         </div>
@@ -341,7 +347,7 @@ export function Home() {
               </div>
 
               <p className="mt-12 text-xl font-medium tracking-[-0.025em] md:text-2xl">
-                What if that's enough to start?
+                What if you gave yourself permission to test it?
               </p>
             </div>
           </div>
@@ -351,7 +357,7 @@ export function Home() {
       {/* PART WE DON'T TALK ABOUT */}
       <section className="bg-white px-6 py-28 md:px-10 md:py-40">
         <div className="mx-auto max-w-[1320px]">
-          <p className="urge-eyebrow">The part we don't talk about</p>
+          <p className="urge-eyebrow">The part we don&apos;t talk about</p>
 
           <div className="mt-12 grid overflow-hidden rounded-[2px] border border-zinc-950/10 md:grid-cols-2">
             <Reveal className="h-full">
@@ -360,7 +366,7 @@ export function Home() {
                   01
                 </span>
                 <h2 className="max-w-[520px] text-4xl font-medium leading-[1.02] tracking-[-0.055em] md:text-5xl lg:text-6xl">
-                  Maybe the hardest part isn't building a business.
+                  Maybe the hardest part isn&apos;t building a business.
                 </h2>
               </div>
             </Reveal>
@@ -371,9 +377,9 @@ export function Home() {
                   02
                 </span>
                 <h2 className="max-w-[520px] text-4xl font-medium leading-[1.02] tracking-[-0.055em] md:text-5xl lg:text-6xl">
-                  Maybe it's{" "}
-                  <span className="text-primary">believing</span> you could
-                  build one.
+                  Maybe it&apos;s{" "}
+                  <span className="text-primary">giving yourself</span> space to
+                  be imperfect.
                 </h2>
               </div>
             </Reveal>
@@ -381,12 +387,12 @@ export function Home() {
 
           <div className="mt-12 grid gap-8 md:grid-cols-2">
             <p className="text-lg leading-8 text-zinc-500">
-              Once you start moving, you can learn. You can test. You can
-              adapt.
+              In a sandbox, you don&apos;t have to get it right on day one. You
+              observe. You try. You change your mind.
             </p>
             <p className="text-lg leading-8 text-zinc-500">
-              You can ask for help. You can find people. You can figure things
-              out.
+              You ask for help. You learn in public. You build something honest
+              with real people.
             </p>
           </div>
         </div>
@@ -395,15 +401,17 @@ export function Home() {
       {/* YOU DON'T HAVE TO DO IT ALONE */}
       <section className="bg-zinc-950 px-6 py-28 text-white md:px-10 md:py-40">
         <div className="mx-auto max-w-[1320px]">
-          <p className="urge-eyebrow text-primary">You don't have to do it alone</p>
+          <p className="urge-eyebrow text-primary">
+            You don&apos;t have to do it alone
+          </p>
 
           <Reveal className="mt-8">
             <div className="max-w-[900px]">
               <h2 className="text-4xl font-medium leading-[1.04] tracking-[-0.055em] md:text-6xl lg:text-7xl">
-                You start with what you have.
+                Bring your curiosity.
               </h2>
               <h2 className="mt-2 text-4xl font-medium leading-[1.04] tracking-[-0.055em] text-white/45 md:text-6xl lg:text-7xl">
-                We help you figure out what to do with it.
+                We&apos;ll build the room around you.
               </h2>
             </div>
           </Reveal>
@@ -441,12 +449,12 @@ export function Home() {
           </p>
 
           <h2 className="mt-8 max-w-[1000px] text-5xl font-medium leading-[0.98] tracking-[-0.06em] text-zinc-950 md:text-7xl lg:text-8xl">
-            So, what could you build?
+            So, what are you curious about?
           </h2>
 
           <p className="mt-10 max-w-[600px] text-lg leading-8 text-black/65">
-            Tell us a little about where you are. We'll help you see what
-            might be worth building from here.
+            Tell us a little about where you are in life right now. We&apos;ll
+            start from there — no pitch deck required.
           </p>
 
           <div className="mt-10 flex items-center gap-4">
@@ -470,7 +478,7 @@ export function Home() {
       <footer className="bg-zinc-950 px-6 py-8 text-white/35 md:px-10">
         <div className="mx-auto flex max-w-[1320px] items-center justify-between text-xs">
           <span className="font-medium text-white">urge</span>
-          <span>Build something useful.</span>
+          <span>A human sandbox for building something useful.</span>
         </div>
       </footer>
     </main>
